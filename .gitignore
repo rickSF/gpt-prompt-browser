@@ -1,0 +1,13 @@
+# 不提交源代码和资源文件
+*.exe
+*.py
+*.spec
+*.json
+*.ico
+build/
+dist/
+_internal/
+generated/
+images/
+node_modules/
+__pycache__/
